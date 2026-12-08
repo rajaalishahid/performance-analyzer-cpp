@@ -1,4 +1,3 @@
-🚀 Hardware Health Monitor (C++ | Windows API)
 # 🖥️ Hardware Health Monitor
 
 A real-time Hardware Health Monitoring Tool built in C++ using Windows API and PDH (Performance Data Helper).
@@ -53,15 +52,17 @@ The system:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 
 
+```text
 HardwareHealthMonitor/
 │
 ├── main.cpp
 ├── hardware_report.txt (auto-generated)
 └── README.md
+```
 
 
 ---
